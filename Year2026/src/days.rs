@@ -2,11 +2,12 @@ use crate::errors::ProjectError;
 
 #[allow(
     clippy::needless_pass_by_value,
-    reason = "What if I will need this input as owned value???"
+    reason = "What if I will need this input as an owned value???"
 )]
 pub fn run(input: String, day: u8, part: u8) -> Result<String, ProjectError> {
     let output: String = match (day, part) {
         (1, 1) => day01::part1::process(&input),
+        (1, 2) => day01::part2::process(&input),
         (day, _) => Err(ProjectError::InvalidDay(day)),
     }?;
 
@@ -19,4 +20,5 @@ pub fn run(input: String, day: u8, part: u8) -> Result<String, ProjectError> {
 pub mod day01 {
     pub mod errors;
     pub mod part1; // 01.12.2026
+    pub mod part2; // 01.12.2026
 }
