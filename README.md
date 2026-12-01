@@ -1,6 +1,6 @@
 # 🎄 Advent of Code
 
-[![Rust](https://img.shields.io/badge/Rust-fde7d5?style=for-the-badge&logo=rust&logoColor=black)](#)
+[![Rust](https://img.shields.io/badge/Rust-fde7d5?style=for-the-badge&logo=rust&logoColor=black)](.)
 
 This repository contains my solutions for the [Advent of Code](https://adventofcode.com/) programming puzzles.
 
@@ -8,13 +8,14 @@ The project is structured as a **Cargo Workspace**, allowing for shared logic be
 
 ## 📂 Project Structure
 
-The repository is organized by year, with a shared `common` library for reusable algorithms (grids, pathfinding, math helpers).
+The repository is organized by year:
 
 ```text
 AdventOfCode/
 ├── common/             # Shared library
 ├── 2025/               # Solutions for 2025
-│   ├── inputs/         # Puzzle inputs (ignored by git)
+├── 2026/               # Solutions for 2026
+│   ├── inputs/         # Puzzle inputs
 │   └── src/
 │       ├── main.rs     # CLI runner
 │       └── days        # Daily solution modules
@@ -30,6 +31,7 @@ You can run solutions through shell script, located in year folder.
 | Year | Stars | Languages | Notes |
 |------|-------|-----------|-------|
 | 2025 | 24/24 | Rust      | Done! |
+| 2026 | 0/24 | Rust      | W.I.P |
 
 ## ⚖️ Disclaimer
 

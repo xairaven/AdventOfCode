@@ -1,0 +1,18 @@
+use crate::errors::ProjectError;
+
+pub fn run(input: String, day: u8, part: u8) -> Result<String, ProjectError> {
+    let output: String = match (day, part) {
+        (1, 1) => day01::part1::process(input),
+        (day, _) => Err(ProjectError::InvalidDay(day)),
+    }?;
+
+    let header = format!("--- Day {day}. Part {part} ---");
+    let formatted_output = format!("{header}\n\n{output}");
+
+    Ok(formatted_output)
+}
+
+pub mod day01 {
+    pub mod errors;
+    pub mod part1; // 01.12.2026
+}
