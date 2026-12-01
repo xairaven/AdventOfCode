@@ -31,10 +31,10 @@ You can run solutions through shell script, located in year folder.
 | Year | Stars | Languages | Notes |
 |------|-------|-----------|-------|
 | 2025 | 24/24 | Rust      | Done! |
-| 2026 | 0/24 | Rust      | W.I.P |
+| 2026 | 1/24 | Rust      | W.I.P |
 
 ## ⚖️ Disclaimer
 
 - **Spoilers**: The source code obviously contains spoilers.
 
-*Happy Hacking!* 🦀
+*Happy Hacking! Solving since 2025 😎* 🦀

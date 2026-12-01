@@ -1,8 +1,12 @@
 use crate::errors::ProjectError;
 
+#[allow(
+    clippy::needless_pass_by_value,
+    reason = "What if I will need this input as owned value???"
+)]
 pub fn run(input: String, day: u8, part: u8) -> Result<String, ProjectError> {
     let output: String = match (day, part) {
-        (1, 1) => day01::part1::process(input),
+        (1, 1) => day01::part1::process(&input),
         (day, _) => Err(ProjectError::InvalidDay(day)),
     }?;
 
