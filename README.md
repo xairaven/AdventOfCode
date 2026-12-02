@@ -12,7 +12,6 @@ The repository is organized by year:
 
 ```text
 AdventOfCode/
-├── common/             # Shared library
 ├── 2025/               # Solutions for 2025
 ├── 2026/               # Solutions for 2026
 │   ├── inputs/         # Puzzle inputs
@@ -31,7 +30,7 @@ You can run solutions through shell script, located in year folder.
 | Year | Stars | Languages | Notes |
 |------|-------|-----------|-------|
 | 2025 | 24/24 | Rust      | Done! |
-| 2026 | 3/24 | Rust      | W.I.P |
+| 2026 | 4/24 | Rust      | W.I.P |
 
 ## ⚖️ Disclaimer
 
