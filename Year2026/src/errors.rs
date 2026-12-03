@@ -17,4 +17,7 @@ pub enum ProjectError {
 
     #[error("Day 02. {0}")]
     Day02(#[from] days::day02::errors::Day02Error),
+
+    #[error("Day 03. {0}")]
+    Day03(#[from] days::day03::errors::Day03Error),
 }

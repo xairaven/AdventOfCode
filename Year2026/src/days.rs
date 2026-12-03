@@ -10,6 +10,7 @@ pub fn run(input: String, day: u8, part: u8) -> Result<String, ProjectError> {
         (1, 2) => day01::part2::process(&input),
         (2, 1) => day02::part1::process(&input),
         (2, 2) => day02::part2::process(&input),
+        (3, 1) => day03::part1::process(&input),
         (day, _) => Err(ProjectError::InvalidDay(day)),
     }?;
 
@@ -28,4 +29,8 @@ pub mod day02 {
     pub mod errors;
     pub mod part1; // 02.12.2026
     pub mod part2; // 02.12.2026
+}
+pub mod day03 {
+    pub mod errors;
+    pub mod part1; // 03.12.2026
 }
