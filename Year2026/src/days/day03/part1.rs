@@ -1,7 +1,7 @@
 use crate::ProjectError;
 use crate::days::day03::errors::Day03Error;
 
-// Answer: ?
+// Answer: 345
 
 type Map = Vec<Vec<Object>>;
 
