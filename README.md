@@ -30,7 +30,7 @@ You can run solutions through shell script, located in year folder.
 | Year | Stars | Languages | Notes |
 |------|-------|-----------|-------|
 | 2025 | 24/24 | Rust      | Done! |
-| 2026 | 6/24 | Rust      | W.I.P |
+| 2026 | 7/24 | Rust      | W.I.P |
 
 ## ⚖️ Disclaimer
 
