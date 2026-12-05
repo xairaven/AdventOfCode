@@ -8,4 +8,7 @@ pub enum Day05Error {
 
     #[error("Failed to parse replace command. {0}")]
     WrongReplace(String),
+
+    #[error("Failed to pop value from the BFS queue")]
+    FailedPopQueue,
 }
