@@ -22,4 +22,13 @@ pub enum Day07Error {
 
     #[error("Failed to parse isize as usize without overflow. {0}")]
     CastUsize(std::num::TryFromIntError),
+
+    #[error("Failed to find result")]
+    ResultNotFound,
+
+    #[error("Location instructions contradict each other")]
+    InconsistentSystem,
+
+    #[error("Result coordinates are not integers")]
+    NotInteger,
 }
