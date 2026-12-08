@@ -10,4 +10,7 @@ pub enum Day08Error {
 
     #[error("Failed to parse number. {0}")]
     ParseNumber(std::num::ParseIntError),
+
+    #[error("Position {0} is outside of the seed")]
+    SeedIndex(usize),
 }
