@@ -1,44 +1,38 @@
 use crate::ProjectError;
 use crate::days::day08::errors::Day08Error;
-use std::ops::Add;
 
 // Answer: hfcwjvcpqhvwjpqh
 
 pub fn process(input: &str) -> Result<String, ProjectError> {
     let data = InputData::try_from(input)?;
-    let full_password = mutate_until_length(data.seed, data.start + data.length, 0, 1)?;
-    let password = password_from_total(&full_password, data.start, data.length);
+    let password = get_password(data);
 
     Ok(password)
 }
 
 type Error = Day08Error;
+type Number = usize;
 
-fn mutate_until_length(
-    input: String, total_length: usize, current: usize, current_length: usize,
-) -> Result<String, Error> {
-    if input.len() >= total_length {
-        return Ok(input);
+fn get_password(data: InputData) -> String {
+    let mut input = data.seed;
+
+    let mut current_length = 1;
+
+    let mut deleted: Number = 0;
+    while input.len() + deleted < data.start + data.length {
+        let piece = input.chars().take(current_length).collect::<String>();
+        let piece = piece.chars().rev().collect::<String>();
+        input.remove(0);
+        input.push_str(&piece);
+
+        current_length += 1;
+        deleted += 1;
     }
 
-    let piece = input
+    input
         .chars()
-        .skip(current)
-        .take(current_length)
-        .collect::<String>();
-    let piece = piece.chars().rev().collect::<String>();
-    let new = input.add(piece.as_str());
-
-    let current = current + 1;
-    let current_length = current_length + 1;
-
-    mutate_until_length(new, total_length, current, current_length)
-}
-
-fn password_from_total(full: &str, start: usize, length: usize) -> String {
-    full.chars()
-        .skip(start - 1)
-        .take(length)
+        .skip(data.start - 1 - deleted)
+        .take(data.length)
         .collect::<String>()
 }
 
